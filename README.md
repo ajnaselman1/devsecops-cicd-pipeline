@@ -1,5 +1,6 @@
 # DevSecOps CI/CD Security Pipeline
 
+![CI Pipeline](https://github.com/ajnaselman1/devsecops-cicd-pipeline/actions/workflows/ci.yml/badge.svg)
 An automated DevSecOps pipeline that integrates security testing, vulnerability scanning, containerization, and continuous integration into the software development lifecycle.
 
 ## Project Overview
